@@ -1,0 +1,53 @@
+*{box-sizing:border-box}
+html,body{height:100%;margin:0}
+body{
+  background:#f6fffa;                 
+  color:#0b4f3c;                       
+  font-family:'Poppins',sans-serif;
+  line-height:1.45;
+  text-align:center;
+}
+
+.container{max-width:720px;margin:36px auto;padding:0 16px}
+h2{margin:6px 0 8px;font-weight:700}
+.sub{margin:4px 0 10px;font-style:italic}
+.prompt{margin:10px 0}
+
+.rules{
+  list-style:disc;
+  text-align:left;        
+  display:inline-block;   
+  padding-left:22px;
+  margin:0 auto 10px;
+}
+
+hr{width:60%;border:0;border-top:1px solid #333;margin:12px auto}
+
+#choices button,#actions button{
+  margin:6px;
+  padding:10px 16px;
+  border:2px solid #0e2930;
+  background:#c9f6f2;
+  color:#0e2930;
+  border-radius:10px;
+  font-weight:700;
+  cursor:pointer;
+}
+
+.result-box{
+  width:clamp(280px,42vw,360px);
+  margin:14px auto;
+  padding:12px 14px;
+  background:#fafafa;     
+  border:2px solid #333;
+  text-align:left;
+}
+#resultBox p { font-size: 1.1em; margin: 0.4em 0; font-weight: 600; }
+
+
+#roundOutcome {
+  font-weight: 600; 
+}
+
+
+[hidden]{display:none!important}

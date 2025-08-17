@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="author" content="Sakire Ipek Demircan Aktas">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bear Ninja Hunter Game</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+</head>
+<body>
+  <main class="container">
+    <h2>Bear, Ninja, Hunter</h2>
+    <p class="sub">Play against the computer!</p>
+
+    <ul class="rules">
+      <li>The Bear Beats the Hunter.</li>
+      <li>The Hunter beats the Ninja.</li>
+      <li>And the Ninja beats the Bear.</li>
+    </ul>
+
+    <p class="prompt">Click a button below to select your choice.</p>
+
+    <hr class="bar">
+    <div id="choices" class="choices">
+      <button class="choice" data-choice="bear">Bear</button>
+      <button class="choice" data-choice="ninja">Ninja</button>
+      <button class="choice" data-choice="hunter">Hunter</button>
+    </div>
+    <hr class="bar">
+
+    <div id="resultBox" class="result-box" hidden>
+      <div id="roundChoices"></div>
+      <p id="roundOutcome"></p>
+    </div>
+
+    <div id="counters" hidden>
+      <p>
+        Your Wins: <span id="playerWins">0</span><br>
+        Computer Wins: <span id="computerWins">0</span><br>
+        Ties: <span id="ties">0</span>
+      </p>
+    </div>
+
+    <div id="actions" hidden>
+      <button id="playAgainBtn">Play Again?</button>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
